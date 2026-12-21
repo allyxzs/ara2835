@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Local notes and exports (local-first agent data stays on device)
+*.local.md
+notes/
+exports/
+
+# Logs and caches
+*.log
+.cache/
+coverage/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+*~
